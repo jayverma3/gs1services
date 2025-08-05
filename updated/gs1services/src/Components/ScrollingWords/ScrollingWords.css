@@ -1,0 +1,31 @@
+.scrolling-words-container {
+  width: 100%;
+  overflow: hidden;
+  background-color: #1c1a17;
+  padding: 10px 0;
+  border-top: 1px solid #f5f1d0;
+  border-bottom: 1px solid #f5f1d0;
+}
+
+.scrolling-words {
+  display: flex;
+  white-space: nowrap;
+  animation: scroll-left 20s linear infinite;
+}
+
+.scrolling-word {
+  font-family: "fraunces", serif;
+  display: inline-block;
+  margin-right: 50px;
+  font-size: 1.5rem;
+  color: #f5f1d0;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

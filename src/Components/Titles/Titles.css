@@ -1,0 +1,35 @@
+.titles-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Center content vertically */
+  align-items: center; /* Center content horizontally */
+  text-align: center; /* Center text */
+  font-family: "Lora", sans-serif;
+  transition: all 3s ease;
+  font-weight: 100;
+  font-size: clamp(1.8rem, 3.5vw, 3.5rem); /* Responsive font size */
+  -webkit-text-stroke: 0.12px rgba(196, 140, 18, 0.7); /* Thinner stroke */
+  text-stroke: 1px rgba(10, 1, 1, 0.99);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: none; /* Removed glow */
+  background: linear-gradient(90deg, rgb(255, 255, 255), rgb(255, 255, 255));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  opacity: 1; /* Visible */
+  animation: fadeIn 2s ease-out, scaleIn 2s ease-out;
+  animation-fill-mode: forwards;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.home-title-line {
+  width: 100%;
+  max-width: 600px;
+  height: 2px;
+  border: none;
+  background: linear-gradient(90deg, #feb47b 0%, rgba(254, 180, 123, 0.5) 100%);
+  margin-top: 10px;
+  border-radius: 2px;
+}

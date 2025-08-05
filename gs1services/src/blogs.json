@@ -1,0 +1,132 @@
+{
+  "basement": [
+    {
+      "name": "Basement Finishing",
+      "description": "Transform your unfinished basement into a beautiful and functional living space.",
+      "price": "$20,000 - $70,000+"
+    },
+    {
+      "name": "Basement Remodeling",
+      "description": "Update your existing basement to better suit your needs and style.",
+      "price": "$15,000 - $50,000+"
+    }
+  ],
+  "bathroom": [
+    {
+      "name": "Full Bathroom Remodel",
+      "description": "Complete gut and remodel of your bathroom with modern layouts and luxurious finishes.",
+      "price": "$10,000 - $30,000+"
+    },
+    {
+      "name": "Tub-to-Shower Conversion",
+      "description": "Replace your old bathtub with a beautiful and accessible walk-in shower.",
+      "price": "$5,000 - $15,000"
+    }
+  ],
+  "concrete": [
+    {
+      "name": "Concrete Driveway",
+      "description": "Durable and long-lasting concrete driveways, professionally installed.",
+      "price": "$8 - $18 per square foot"
+    },
+    {
+      "name": "Concrete Patio",
+      "description": "Create a beautiful and functional outdoor living space with a custom concrete patio.",
+      "price": "$6 - $15 per square foot"
+    }
+  ],
+  "decks": [
+    {
+      "name": "Custom Deck Design",
+      "description": "Collaborative design process to create the perfect deck for your outdoor living space.",
+      "price": "$500 - $2,000"
+    },
+    {
+      "name": "Deck Installation",
+      "description": "Professional installation of wood or composite decks, built to last.",
+      "price": "$3,000 - $15,000"
+    },
+    {
+      "name": "Deck Repair & Refinishing",
+      "description": "Restore the beauty and safety of your existing deck.",
+      "price": "$500 - $2,500"
+    }
+  ],
+  "gutters": [
+    {
+      "name": "Gutter Installation",
+      "description": "Seamless gutter installation to protect your home from water damage.",
+      "price": "$5 - $15 per foot"
+    },
+    {
+      "name": "Gutter Cleaning & Repair",
+      "description": "Thorough cleaning and repair of your existing gutter system.",
+      "price": "$100 - $400"
+    }
+  ],
+  "roofing": [
+    {
+      "name": "New Roof Installation",
+      "description": "Complete installation of a new roof system, ensuring durability and protection.",
+      "price": "$5,000 - $20,000"
+    },
+    {
+      "name": "Roof Repair",
+      "description": "Expert repair of leaks, missing shingles, and other common roofing issues.",
+      "price": "$200 - $1,500"
+    },
+    {
+      "name": "Roof Inspection",
+      "description": "Thorough inspection to assess the condition of your roof and identify potential problems.",
+      "price": "$100 - $300"
+    }
+  ],
+  "kitchen": [
+    {
+      "name": "Full Kitchen Remodel",
+      "description": "Complete transformation of your kitchen with new cabinets, countertops, and appliances.",
+      "price": "$15,000 - $50,000+"
+    },
+    {
+      "name": "Cabinet Refacing",
+      "description": "A cost-effective way to update the look of your kitchen.",
+      "price": "$5,000 - $15,000"
+    }
+  ],
+  "siding": [
+    {
+      "name": "Siding Installation",
+      "description": "Expert installation of new siding to enhance your home's curb appeal and energy efficiency.",
+      "price": "$4,000 - $15,000"
+    },
+    {
+      "name": "Siding Repair",
+      "description": "Professional repair of damaged or warped siding panels.",
+      "price": "$200 - $1,000"
+    }
+  ],
+  "windows": [
+    {
+      "name": "Window Installation",
+      "description": "Energy-efficient window installations to improve comfort and reduce utility bills.",
+      "price": "$300 - $1,000 per window"
+    },
+    {
+      "name": "Window Repair",
+      "description": "Repair of broken seals, cracks, and other window issues.",
+      "price": "$100 - $500"
+    }
+  ],
+  "insulation": [
+    {
+      "name": "Attic Insulation",
+      "description": "Properly insulating your attic is one of the most effective ways to reduce energy loss.",
+      "price": "$1,500 - $3,500"
+    },
+    {
+      "name": "Wall Insulation",
+      "description": "Insulating walls can significantly improve comfort and reduce noise transmission.",
+      "price": "$1,000 - $2,500"
+    }
+  ]
+}

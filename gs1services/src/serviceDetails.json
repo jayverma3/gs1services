@@ -1,0 +1,472 @@
+{
+  "basement": {
+    "why": {
+      "title": "Why Finish a Basement?",
+      "image": "/src/assets/images/services/basement/tips-for-finishing-basements.jpg",
+      "description": [
+        "Increases your home's livable square footage.",
+        "Boosts the resale value of your property significantly.",
+        "Provides a dedicated space for entertainment, a home gym, or a home office.",
+        "Cost-effective alternative to building a home addition."
+      ]
+    },
+    "where": {
+      "title": "Where Can We Build?",
+      "image": "/src/assets/images/services/basement/Finished+Basement+Framing.jpg",
+      "description": [
+        "Full and partial basement finishing.",
+        "Custom layouts to suit your specific needs.",
+        "Egress window installation for safety and code compliance.",
+        "Integrated moisture and waterproofing solutions."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of a Finished Basement",
+      "image": "/src/assets/images/services/basement/basement-framing-and-electrical.jpg",
+      "description": [
+        "Improved energy efficiency by insulating foundation walls.",
+        "Creates a comfortable, temperature-controlled environment year-round.",
+        "Adds a versatile space for family activities and storage.",
+        "Can generate rental income if designed as a separate apartment."
+      ]
+    },
+    "images": {
+      "title": "Our Basement Projects",
+      "gallery": [
+        {
+          "title": "Modern Entertainment Hub",
+          "image": "/src/assets/images/services/basement/Screen-Shot-2020-09-23-at-11.15.19-AM.png",
+          "description": "A fully finished basement with a custom bar and entertainment center."
+        },
+        {
+          "title": "Cozy Family Room",
+          "image": "/src/assets/images/services/basement/tips-for-finishing-basements.jpg",
+          "description": "A warm and inviting family room, perfect for movie nights."
+        }
+      ]
+    }
+  },
+  "bathroom": {
+    "why": {
+      "title": "Why Remodel Your Bathroom?",
+      "image": "/src/assets/images/services/bathroom/budget-bathroom-remodeling.jpg",
+      "description": [
+        "Update outdated fixtures and finishes for a modern look.",
+        "Improve functionality and layout for better use of space.",
+        "Increase your home's resale value.",
+        "Enhance energy efficiency with new, water-saving fixtures."
+      ]
+    },
+    "where": {
+      "title": "Our Bathroom Capabilities",
+      "image": "/src/assets/images/services/bathroom/bathroom-renovation-in-bangalore-1.jpg",
+      "description": [
+        "Complete gut renovations and remodels.",
+        "Tub-to-shower conversions and vice-versa.",
+        "Custom tile work for floors and showers.",
+        "Vanity, lighting, and fixture installation."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of a New Bathroom",
+      "image": "/src/assets/images/services/bathroom/renovating-a-bathroom-nz-2-1024x691.jpg",
+      "description": [
+        "Creates a relaxing, spa-like retreat in your own home.",
+        "Improves home hygiene with easier-to-clean surfaces.",
+        "Fixes existing plumbing issues and prevents future leaks.",
+        "Better lighting and ventilation for a healthier environment."
+      ]
+    },
+    "images": {
+      "title": "Bathroom Transformations",
+      "gallery": [
+        {
+          "title": "Sleek & Modern",
+          "image": "/src/assets/images/services/bathroom/Artboard-91000-s&s-01.png",
+          "description": "A contemporary bathroom featuring clean lines and high-end finishes."
+        },
+        {
+          "title": "Classic Elegance",
+          "image": "/src/assets/images/services/bathroom/budget-bathroom-remodeling.jpg",
+          "description": "A timeless design with classic fixtures and a calming color palette."
+        }
+      ]
+    }
+  },
+  "concrete": {
+    "why": {
+      "title": "Why Choose Concrete?",
+      "image": "/src/assets/images/services/concrete/Concrete-Foundation-work-0864-640w.webp",
+      "description": [
+        "Exceptional durability and longevity, lasting for decades.",
+        "Low maintenance requirements compared to other materials.",
+        "Versatile design options with stamping and coloring.",
+        "High strength, suitable for driveways, foundations, and patios."
+      ]
+    },
+    "where": {
+      "title": "Our Concrete Services",
+      "image": "/src/assets/images/services/concrete/concrete-works-500x500.webp",
+      "description": [
+        "Driveway and walkway installation and repair.",
+        "Custom patio design and pouring.",
+        "Foundation pouring for new constructions and additions.",
+        "Retaining walls and other structural concrete work."
+      ]
+    },
+    "benefits": {
+      "title": "Advantages of Professional Concrete",
+      "image": "/src/assets/images/services/concrete/pexels-jvalenciazz-12845907.jpg",
+      "description": [
+        "Increases curb appeal and property value.",
+        "Provides a safe, stable, and even surface.",
+        "Resistant to fire, rot, and insect damage.",
+        "Cost-effective over its long lifespan."
+      ]
+    },
+    "images": {
+      "title": "Our Concrete Work",
+      "gallery": [
+        {
+          "title": "Stamped Patio",
+          "image": "/src/assets/images/services/concrete/istockphoto-186821913-612x612.jpg",
+          "description": "A beautiful stamped concrete patio that mimics natural stone."
+        },
+        {
+          "title": "Solid Foundation",
+          "image": "/src/assets/images/services/concrete/Concrete-Foundation-work-0864-640w.webp",
+          "description": "A precisely poured foundation, ensuring structural integrity for a new home."
+        }
+      ]
+    }
+  },
+  "decks": {
+    "why": {
+      "title": "Why Build a Deck?",
+      "image": "/src/assets/images/services/deck/gallery_3.jpg",
+      "description": [
+        "Expands your outdoor living and entertainment space.",
+        "Increases the value and appeal of your home.",
+        "Provides a great space for grilling, dining, and relaxing.",
+        "Can be customized to fit any home style and backyard size."
+      ]
+    },
+    "where": {
+      "title": "Our Deck Building Services",
+      "image": "/src/assets/images/services/deck/timber-deck-pod.jpg",
+      "description": [
+        "Custom deck design using wood or composite materials.",
+        "Multi-level and raised deck construction.",
+        "Integrated benches, planters, and lighting.",
+        "Deck repair, refinishing, and expansion."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of a New Deck",
+      "image": "/src/assets/images/services/deck/more-work-than-i-thought-but-turned-out-better-than-i-could-v0-bpos9pderiva1.webp",
+      "description": [
+        "Offers a high return on investment.",
+        "Creates a beautiful focal point for your backyard.",
+        "Improves the functionality of your outdoor space.",
+        "Quick to install compared to other home additions."
+      ]
+    },
+    "images": {
+      "title": "Our Deck Projects",
+      "gallery": [
+        {
+          "title": "Spacious Composite Deck",
+          "image": "/src/assets/images/services/deck/hq720.jpg",
+          "description": "A large, low-maintenance composite deck perfect for entertaining."
+        },
+        {
+          "title": "Natural Wood Beauty",
+          "image": "/src/assets/images/services/deck/gallery_3.jpg",
+          "description": "A classic wood deck that blends seamlessly with the natural surroundings."
+        }
+      ]
+    }
+  },
+  "gutters": {
+    "why": {
+      "title": "Why Are Gutters Important?",
+      "image": "/src/assets/images/services/gutters/Clogged-Gutter-2.jpeg",
+      "description": [
+        "Protect your home's foundation from water damage.",
+        "Prevent soil erosion around your property.",
+        "Stop water from damaging your siding and roof.",
+        "Keep basements and crawl spaces dry."
+      ]
+    },
+    "where": {
+      "title": "Our Gutter Services",
+      "image": "/src/assets/images/services/gutters/Downspout-Drain-cleaning-1.jpg",
+      "description": [
+        "Seamless gutter installation in aluminum and copper.",
+        "Gutter guard and leaf protection systems.",
+        "Gutter cleaning and maintenance.",
+        "Repair of leaks, sagging, and damaged sections."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of Professional Gutter Service",
+      "image": "/src/assets/images/services/gutters/fast-fix-gutters-retina_retina_8aa0115581e9031690c8a2109a163022.webp",
+      "description": [
+        "Ensures proper water flow and drainage.",
+        "Prevents pest infestations in clogged gutters.",
+        "Extends the life of your roof and siding.",
+        "Avoids the safety risks of DIY gutter cleaning."
+      ]
+    },
+    "images": {
+      "title": "Gutter System Examples",
+      "gallery": [
+        {
+          "title": "Seamless Installation",
+          "image": "/src/assets/images/services/gutters/AdobeStock_917377453.jpeg",
+          "description": "Clean and efficient seamless gutters that complement the home's exterior."
+        },
+        {
+          "title": "Gutter Guard System",
+          "image": "/src/assets/images/services/gutters/Clogged-Gutter-2.jpeg",
+          "description": "Installation of a gutter guard to prevent debris buildup."
+        }
+      ]
+    }
+  },
+  "insulation": {
+    "why": {
+      "title": "Why is Insulation Crucial?",
+      "image": "/src/assets/images/services/roof/ARoofingCompany.webp",
+      "description": [
+        "Reduces energy consumption and lowers utility bills.",
+        "Maintains a consistent and comfortable indoor temperature.",
+        "Minimizes outside noise for a quieter home.",
+        "Prevents moisture condensation and mold growth."
+      ]
+    },
+    "where": {
+      "title": "Our Insulation Services",
+      "image": "/src/assets/images/services/roof/Capital-Safety-Residential-41.jpg",
+      "description": [
+        "Attic insulation (blown-in and batts).",
+        "Wall insulation for new and existing homes.",
+        "Crawl space and basement insulation.",
+        "Air sealing to eliminate drafts and energy loss."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of Proper Insulation",
+      "image": "/src/assets/images/services/roof/roofing.jpg",
+      "description": [
+        "Significant savings on heating and cooling costs.",
+        "Increased home comfort in all seasons.",
+        "Improves your home's energy efficiency rating.",
+        "Extends the life of your HVAC system."
+      ]
+    },
+    "images": {
+      "title": "Insulation Projects",
+      "gallery": [
+        {
+          "title": "Attic Blown-In Insulation",
+          "image": "/src/assets/images/services/roof/ARoofingCompany.webp",
+          "description": "Ensuring a thick, even layer of insulation in an attic for maximum efficiency."
+        },
+        {
+          "title": "Wall Cavity Fill",
+          "image": "/src/assets/images/services/roof/Roofing-Contractors-Sherwood-OR.jpg",
+          "description": "Insulating exterior walls to create a thermal barrier."
+        }
+      ]
+    }
+  },
+  "kitchen": {
+    "why": {
+      "title": "Why Remodel Your Kitchen?",
+      "image": "/src/assets/images/services/kitchen/do-you-need-a-permit-1024x683.png",
+      "description": [
+        "The kitchen is the heart of the home; a remodel improves its core.",
+        "Enhances functionality and workflow for cooking and entertaining.",
+        "Dramatically increases the resale value of your home.",
+        "Allows you to customize the space to your lifestyle and taste."
+      ]
+    },
+    "where": {
+      "title": "Our Kitchen Remodeling Services",
+      "image": "/src/assets/images/services/kitchen/Kitchen-Remodeling-Construction-Project-Mesa-1030x773.jpg",
+      "description": [
+        "Full kitchen gut and redesign.",
+        "Custom cabinet installation and refacing.",
+        "Countertop replacement (granite, quartz, etc.).",
+        "Backsplash, flooring, and lighting installation."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of a New Kitchen",
+      "image": "/src/assets/images/services/kitchen/Two-Rea-Pro-Construction-employees-work-on-a-kitchen-remodel-1024x731.webp",
+      "description": [
+        "A beautiful and inspiring space for you and your family.",
+        "Improved safety with modern appliances and electrical work.",
+        "Better storage and organization solutions.",
+        "Energy savings from new, efficient appliances."
+      ]
+    },
+    "images": {
+      "title": "Our Kitchen Creations",
+      "gallery": [
+        {
+          "title": "Modern Chef's Kitchen",
+          "image": "/src/assets/images/services/kitchen/Design-indian-kitchen-under-construction-(2).jpg",
+          "description": "A spacious and modern kitchen designed for functionality and style."
+        },
+        {
+          "title": "Under Construction",
+          "image": "/src/assets/images/services/kitchen/Kitchen-Remodeling-Construction-Project-Mesa-1030x773.jpg",
+          "description": "The framework of a custom kitchen remodel, showcasing the quality of our process."
+        }
+      ]
+    }
+  },
+  "roofing": {
+    "why": {
+      "title": "Why Replace Your Roof?",
+      "image": "/src/assets/images/services/roof/roofing.jpg",
+      "description": [
+        "A new roof is your home's first line of defense against the elements.",
+        "Prevents costly water damage from leaks.",
+        "Improves energy efficiency and reduces utility bills.",
+        "Enhances your home's curb appeal and overall value."
+      ]
+    },
+    "where": {
+      "title": "Our Roofing Services",
+      "image": "/src/assets/images/services/roof/ARoofingCompany.webp",
+      "description": [
+        "Asphalt shingle, metal, and flat roof installation.",
+        "Complete tear-off and replacement.",
+        "Leak detection and repair.",
+        "Storm damage assessment and repair."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of a New Roof",
+      "image": "/src/assets/images/services/roof/Capital-Safety-Residential-41.jpg",
+      "description": [
+        "Long-term peace of mind and protection.",
+        "May lower your homeowner's insurance premiums.",
+        "Improved attic ventilation and temperature regulation.",
+        "A fresh, updated look for your entire home."
+      ]
+    },
+    "images": {
+      "title": "Our Roofing Work",
+      "gallery": [
+        {
+          "title": "Precision Installation",
+          "image": "/src/assets/images/services/roof/Roofing-Contractors-Sherwood-OR.jpg",
+          "description": "A team of professionals ensuring every shingle is perfectly placed."
+        },
+        {
+          "title": "Durable Protection",
+          "image": "/src/assets/images/services/roof/roofing.jpg",
+          "description": "A completed roof, ready to protect the home for years to come."
+        }
+      ]
+    }
+  },
+  "siding": {
+    "why": {
+      "title": "Why Install New Siding?",
+      "image": "/src/assets/images/services/siding/shutterstock_1579247497-min-scaled.jpg",
+      "description": [
+        "Instantly transforms your home's exterior and boosts curb appeal.",
+        "Protects the underlying structure from moisture, wind, and pests.",
+        "Can improve your home's insulation and energy efficiency.",
+        "Reduces maintenance needs compared to painted wood."
+      ]
+    },
+    "where": {
+      "title": "Our Siding Services",
+      "image": "/src/assets/images/services/siding/siding-install.jpeg",
+      "description": [
+        "Vinyl, fiber cement, and wood siding installation.",
+        "Soffit and fascia replacement.",
+        "Siding repair for cracks, warping, and damage.",
+        "Full siding replacement and design consultation."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of New Siding",
+      "image": "/src/assets/images/services/siding/Siding-by-Preserve-Services.jpg",
+      "description": [
+        "Increased home value and marketability.",
+        "A durable, long-lasting exterior finish.",
+        "A wide variety of colors and styles to choose from.",
+        "Lower energy bills and a more comfortable home."
+      ]
+    },
+    "images": {
+      "title": "Siding Projects",
+      "gallery": [
+        {
+          "title": "Modern Farmhouse Look",
+          "image": "/src/assets/images/services/siding/2.webp",
+          "description": "Crisp white siding creates a clean and modern aesthetic."
+        },
+        {
+          "title": "Expert Installation",
+          "image": "/src/assets/images/services/siding/siding-install.jpeg",
+          "description": "Our team carefully installs new siding, ensuring a perfect fit and finish."
+        }
+      ]
+    }
+  },
+  "windows": {
+    "why": {
+      "title": "Why Replace Your Windows?",
+      "image": "/src/assets/images/services/windows/1.jpg",
+      "description": [
+        "Improves energy efficiency, lowering heating and cooling costs.",
+        "Enhances home comfort by eliminating drafts.",
+        "Reduces outside noise for a quieter interior.",
+        "Increases natural light and improves your view."
+      ]
+    },
+    "where": {
+      "title": "Our Window Services",
+      "image": "/src/assets/images/services/windows/Installing-new-timber-sash-windows.webp",
+      "description": [
+        "Full window replacement with vinyl, wood, or fiberglass frames.",
+        "New construction window installation.",
+        "Custom window sizes and shapes.",
+        "Repair of broken seals, cracks, and hardware."
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of New Windows",
+      "image": "/src/assets/images/services/windows/white-upvc-windows-work-1716440087-7442406.jpeg",
+      "description": [
+        "Boosts curb appeal and home value.",
+        "Easy to operate and clean.",
+        "Improved safety and security features.",
+        "UV protection for your furniture and flooring."
+      ]
+    },
+    "images": {
+      "title": "Window Installations",
+      "gallery": [
+        {
+          "title": "Modern Aluminum Frames",
+          "image": "/src/assets/images/services/windows/aluminium-window-work-services-20240524180902294.jpg",
+          "description": "Sleek and durable aluminum windows for a contemporary home."
+        },
+        {
+          "title": "Classic Timber Sash",
+          "image": "/src/assets/images/services/windows/Installing-new-timber-sash-windows.webp",
+          "description": "Beautifully crafted timber sash windows that add traditional charm."
+        }
+      ]
+    }
+  }
+}

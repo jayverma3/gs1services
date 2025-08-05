@@ -1,0 +1,90 @@
+.dream-home-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: "fraunces", serif;
+  padding: 2rem;
+  box-sizing: border-box;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.dream-home-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.dream-home-title,
+.dream-home-subtitle,
+.dream-home-button-link {
+  position: relative;
+  z-index: 2;
+}
+
+.dream-home-title {
+  font-size: 6rem;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.dream-home-subtitle {
+  font-size: 2rem;
+  font-weight: 300;
+  margin: 1.5rem 0 2.5rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.dream-home-button {
+  background-color: #c5b567;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 50px;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.dream-home-button:hover {
+  background-color: #fff;
+  color: #1a1a1a;
+  transform: translateY(-3px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .dream-home-title {
+    font-size: 4rem;
+  }
+  .dream-home-subtitle {
+    font-sze: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .dream-home-title {
+    font-size: 3rem;
+  }
+  .dream-home-subtitle {
+    font-size: 1.2rem;
+  }
+  .dream-home-button {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+}

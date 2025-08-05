@@ -1,0 +1,115 @@
+.ps-wrapper {
+  padding: 5rem 2rem;
+  background-color: #1c1a17;
+  color: #f5f1d0;
+  overflow: hidden;
+}
+
+.ps-header-content {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.ps-main-title {
+  font-family: "fraunces", serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #f3ca20;
+  margin-bottom: 1rem;
+}
+
+.ps-title-underline {
+  height: 4px;
+  background-color: #f3ca20;
+  border: none;
+  margin: 0 auto;
+}
+
+.ps-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ps-card {
+  background: #2a2825;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid #444;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ps-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.ps-problem-section {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: #33312e;
+}
+
+.ps-icon-wrapper {
+  margin-right: 1.5rem;
+}
+
+.problem-icon {
+  color: #f3ca20;
+}
+
+.ps-problem-title {
+  font-family: "fraunces", serif;
+  font-size: 1.3rem;
+  color: #ffffff;
+  margin: 0;
+}
+
+.ps-solution-section {
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: flex-start;
+  background: #2a2825;
+}
+
+.solution-icon {
+  color: #5cb85c;
+  margin-right: 1rem;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.ps-solution-text {
+  font-family: "Merriweather Sans", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #e0e0e0;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .ps-wrapper {
+    padding: 4rem 1rem;
+  }
+
+  .ps-main-title {
+    font-size: 2.5rem;
+  }
+
+  .ps-problem-section,
+  .ps-solution-section {
+    padding: 1.5rem;
+  }
+
+  .ps-problem-title {
+    font-size: 1.1rem;
+  }
+
+  .ps-solution-text {
+    font-size: 0.95rem;
+  }
+}

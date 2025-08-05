@@ -1,0 +1,37 @@
+import React from "react";
+import Header from "../../Components/Header/Header";
+import Footer from "../../Components/Footer/Footer";
+import ServiceLayout from "../../Components/ServiceLayout/ServiceLayout";
+import blogData from "../../blogs.json";
+import whyData from "../../why.json";
+import windowImage from "../../assets/images/wall.jpg";
+import detailsData from "../../serviceDetails.json";
+
+import window1 from "../../assets/images/services/windows/1.jpg";
+import window2 from "../../assets/images/services/windows/aluminium-window-work-services-20240524180902294.jpg";
+import window3 from "../../assets/images/services/windows/Installing-new-timber-sash-windows.webp";
+import window4 from "../../assets/images/services/windows/white-upvc-windows-work-1716440087-7442406.jpeg";
+
+const ServiceWindows = () => {
+  const windowImages = [window1, window2, window3, window4];
+
+  return (
+    <div>
+      <Header />
+      <div style={{ paddingTop: "80px" }}>
+        <ServiceLayout
+          title="Window Services"
+          description="Professional window repairs and installations to restore comfort and energy efficiency."
+          images={windowImages}
+          blogs={blogData.windows}
+          whyData={whyData.windows}
+          detailsData={detailsData.windows}
+          service="windows"
+        />
+      </div>
+      <Footer />
+    </div>
+  );
+};
+
+export default ServiceWindows;

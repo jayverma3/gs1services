@@ -1,0 +1,84 @@
+.aswb-section {
+  background-color: #1c1a17;
+  padding: 6rem 0;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  color: #f0f0f0;
+}
+
+.aswb-content {
+  margin-bottom: 4rem;
+  padding: 0 2rem;
+}
+
+.aswb-title {
+  font-family: "fraunces", serif;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #f3ca20;
+  margin-bottom: 1rem;
+}
+
+.aswb-subtitle {
+  font-family: "Merriweather Sans", sans-serif;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  max-width: 600px;
+  margin: 0 auto;
+  color: #e0e0e0;
+}
+
+.aswb-scrolling-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Gradient mask to fade words at the edges */
+.aswb-scrolling-container::before,
+.aswb-scrolling-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 15%; /* Adjust width of the fade */
+  z-index: 2;
+}
+
+.aswb-scrolling-container::before {
+  left: 0;
+  background: linear-gradient(to right, #1c1a17, transparent);
+}
+
+.aswb-scrolling-container::after {
+  right: 0;
+  background: linear-gradient(to left, #1c1a17, transparent);
+}
+
+.aswb-word-row-wrapper {
+  width: 100%;
+  overflow: hidden; /* Hide the non-animated part */
+}
+
+.aswb-word-row {
+  display: flex;
+  flex-shrink: 0;
+  width: max-content;
+}
+
+.aswb-word {
+  font-family: "fraunces", serif;
+  font-size: clamp(2rem, 8vw, 5rem);
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 0 2rem;
+  color: rgba(255, 255, 255, 0.15);
+  white-space: nowrap;
+}
+
+/* Add a bit of visual variety to the rows */
+.aswb-word-row:nth-child(2) .aswb-word {
+  color: rgba(255, 255, 255, 0.25);
+  font-style: italic;
+}

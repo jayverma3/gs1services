@@ -1,0 +1,131 @@
+.sct-container {
+  display: flex;
+  margin: 2rem 0;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  font-family: "Open Sans", sans-serif;
+  background-color: var(--background-primary);
+}
+
+.sct-left-panel {
+  width: 300px;
+  background-color: var(--background-secondary);
+  border-right: 1px solid var(--border-color);
+  padding: 1.5rem;
+  flex-shrink: 0;
+}
+
+.sct-service-title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--accent-color);
+}
+
+.sct-left-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sct-tab {
+  padding: 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.sct-tab:hover {
+  background-color: var(--background-primary);
+  color: var(--text-primary);
+}
+
+.sct-tab.active {
+  background-color: var(--accent-color);
+  color: #fff;
+  font-weight: 600;
+  border-color: var(--accent-color);
+}
+
+.sct-right-panel {
+  flex-grow: 1;
+  padding: 2.5rem;
+  color: var(--text-primary);
+}
+
+.sct-title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.sct-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px var(--shadow-color);
+}
+
+.sct-description-paragraph {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.sct-points {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+}
+
+.sct-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.check-icon {
+  width: 22px;
+  height: 22px;
+  color: var(--accent-color);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.sct-cta-button {
+  background-color: var(--accent-color);
+  color: #fff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 1.5rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.sct-cta-button:hover {
+  background-color: #b3a254; /* A slightly darker accent */
+}

@@ -1,0 +1,6 @@
+.underline-component {
+  height: 2px;
+  background: linear-gradient(to right, #d2691e, #f5f1d0, #d2691e);
+  margin: 1.5rem 0;
+  width: 100%;
+}

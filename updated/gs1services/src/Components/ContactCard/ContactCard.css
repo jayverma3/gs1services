@@ -1,0 +1,158 @@
+.contact-us-card-container {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: "Merriweather Sans", sans-serif;
+  color: #111;
+}
+
+.text-section {
+  flex: 1 1;
+  min-width: 280px;
+  color: rgb(153, 146, 79);
+  line-height: 1;
+  margin: 0;
+  font-weight: 200;
+  font-family: "fraunces", serif;
+  font-style: normal;
+  font-stretch: normal;
+  font-variant: normal;
+  font-size: 4rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: rgb(153, 146, 79);
+}
+
+.text-section h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.text-section p {
+  font-size: 1rem;
+  color: rgb(244, 245, 208);
+  line-height: 1.5;
+}
+
+.form-section {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #1c1a17;
+  border: 1px solid #f5f1d0;
+  color: #f5f1d0;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+  z-index: 10;
+}
+
+.form-section label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+
+  color: rgb(244, 245, 208);
+  margin-bottom: 2rem;
+  line-height: 1.5;
+  font-size: 1.1rem;
+
+  margin: 0;
+  font-weight: 500;
+  font-family: "fraunces", serif;
+  font-style: normal;
+  font-stretch: normal;
+  font-variant: normal;
+}
+
+.form-section input,
+.form-section textarea {
+  background-color: #f5f1d0;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-section input:focus,
+.form-section textarea:focus {
+  border-color: #d2691e;
+}
+
+.form-section textarea {
+  min-height: 80px; /* Adjusted for smaller screens */
+}
+
+.form-section button {
+  background-color: #f5f1d0;
+  color: black;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background-color 0.3s ease;
+}
+
+.form-section button:hover {
+  background-color: #b55a17;
+}
+
+.image-section {
+  flex: 1 1 100%;
+  margin-top: 1rem;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.image-section img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contact-us-card-container {
+    flex-direction: column;
+    position: static;
+  }
+
+  .form-section {
+    position: static;
+    width: 100%;
+    padding: 1rem 0;
+    box-shadow: none;
+  }
+
+  .form-section input,
+  .form-section textarea {
+    font-size: 0.9rem;
+    width: 100%; /* Ensure full width */
+    box-sizing: border-box; /* Include padding and border in width */
+  }
+
+  .form-section textarea {
+    min-height: 80px; /* Smaller height for mobile */
+  }
+
+  .text-section {
+    min-width: 100%;
+  }
+}

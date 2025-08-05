@@ -1,0 +1,105 @@
+.sc-image-text-container {
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+  color: #343a40;
+  padding: 6rem 2rem;
+  text-align: center;
+  font-family: "Open Sans", sans-serif;
+  overflow: hidden;
+}
+
+.main-heading {
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #212529;
+}
+
+.subheading {
+  font-size: 1.2rem;
+  color: #6c757d;
+  margin-bottom: 5rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.8;
+}
+
+.sc-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card-image-wrapper {
+  overflow: hidden;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.card-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-text {
+  padding: 2.5rem;
+  flex-grow: 1;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #212529;
+}
+
+.card-description {
+  font-size: 1rem;
+  color: #495057;
+  line-height: 1.7;
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.card-link {
+  color: #c5b567;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.card-link:hover {
+  color: #a89a53;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .main-heading {
+    font-size: 2.8rem;
+  }
+  .subheading {
+    font-size: 1.1rem;
+  }
+  .sc-cards-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}

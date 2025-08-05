@@ -1,0 +1,582 @@
+{
+  "insulation": {
+    "attic": {
+      "title": "Attic Insulation: Your First Line of Defense",
+      "image": "/src/assets/images/services/insulation/attic.jpg",
+      "description": [
+        "A properly insulated attic is crucial for maintaining a comfortable home environment and reducing energy consumption. It acts as a thermal barrier, significantly cutting down on heat loss during the winter and preventing excessive heat gain in the summer.",
+        "Our team will assess your current insulation levels and recommend the best solution to meet modern energy standards. We ensure complete coverage, sealing air leaks, and proper ventilation to maximize performance."
+      ],
+      "points": [
+        "Drastically lowers heating and cooling costs year-round.",
+        "Improves overall home comfort by eliminating drafts and hot spots.",
+        "Extends the life of your HVAC system by reducing its workload.",
+        "We offer professional installation of blown-in fiberglass or cellulose for a seamless fit."
+      ]
+    },
+    "wall": {
+      "title": "Comprehensive Wall Insulation",
+      "image": "/src/assets/images/services/insulation/wall.jpg",
+      "description": [
+        "Insulating the walls of your home is a key step in creating a complete thermal envelope. This process involves filling the empty cavities in your exterior walls with high-performance insulation, which stops air movement and heat transfer.",
+        "This service not only enhances thermal performance but also provides significant soundproofing benefits, making your home a quieter and more peaceful space."
+      ],
+      "points": [
+        "Creates a robust thermal barrier against outside temperatures.",
+        "Significantly reduces noise transmission from outdoors.",
+        "Increases the structural integrity and R-value of your walls.",
+        "Ideal for both new construction and existing homes."
+      ]
+    },
+    "fiberglass": {
+      "title": "Fiberglass: The Trusted Standard",
+      "image": "/src/assets/images/services/insulation/fiberglass.jpg",
+      "description": [
+        "Fiberglass is a highly effective and widely trusted insulation material, known for its excellent thermal performance and cost-effectiveness. Composed of fine glass fibers, it's naturally non-combustible and resistant to moisture, preventing mold and mildew growth.",
+        "Its versatility makes it suitable for nearly any application, from attics and walls to crawl spaces and basements."
+      ],
+      "points": [
+        "A cost-effective solution with a high R-value per inch.",
+        "Naturally non-combustible and resistant to moisture damage.",
+        "Available in batts for easy installation and loose-fill for tight spaces.",
+        "Excellent sound-absorbing properties."
+      ]
+    },
+    "cellulose": {
+      "title": "Cellulose: The Eco-Friendly Choice",
+      "image": "/src/assets/images/services/insulation/cellulose.jpg",
+      "description": [
+        "For homeowners seeking a sustainable solution, cellulose insulation is an outstanding choice. Made from up to 85% recycled paper products, it's a green material that delivers superior performance. The material is chemically treated to be highly resistant to fire, pests, and mold.",
+        "Its dense, fibrous structure allows it to fill cavities completely, eliminating air gaps and creating a highly effective thermal and sound barrier."
+      ],
+      "points": [
+        "An environmentally friendly option with a high recycled content.",
+        "Treated for Class-A fire resistance and pest deterrence.",
+        "Provides exceptional soundproofing, ideal for media rooms and bedrooms.",
+        "Offers superior air-sealing capabilities."
+      ]
+    }
+  },
+  "basement": {
+    "finishing": {
+      "title": "Complete Basement Finishing",
+      "image": "/src/assets/images/services/basement/finishing.jpg",
+      "description": [
+        "Unlock the hidden potential of your home by transforming your unfinished basement into a beautiful and functional living area. We handle every aspect of the project, from initial design to the final touches.",
+        "Our comprehensive service includes moisture-resistant framing, professional drywall installation, durable flooring, modern lighting, and custom ceiling options. We work with you to create a space that perfectly fits your family's needs."
+      ],
+      "points": [
+        "Adds significant square footage and value to your home.",
+        "Customizable layouts for home theaters, gyms, offices, or guest suites.",
+        "Includes all necessary plumbing and electrical work.",
+        "Focus on moisture control and proper egress for a safe, dry space."
+      ]
+    },
+    "remodeling": {
+      "title": "Modern Basement Remodeling",
+      "image": "/src/assets/images/services/basement/remodeling.jpg",
+      "description": [
+        "Is your finished basement stuck in the past? We can help you modernize and reimagine the space. Our remodeling services focus on updating outdated designs, improving functionality, and incorporating the latest trends and materials.",
+        "Whether you want to open up the layout, add a wet bar, or create a brighter, more inviting atmosphere, our team has the expertise to bring your vision to life."
+      ],
+      "points": [
+        "Update your existing basement with a fresh, modern design.",
+        "Upgrade fixtures, lighting, flooring, and finishes.",
+        "Reconfigure the layout to better suit your current lifestyle.",
+        "Enhance energy efficiency with new windows and insulation."
+      ]
+    },
+    "egress": {
+      "title": "Egress Window Installation",
+      "image": "/src/assets/images/services/basement/egress.jpg",
+      "description": [
+        "Safety and natural light are paramount in any basement living space. An egress window provides a reliable escape route in case of an emergency and is a legal requirement for any basement bedroom.",
+        "Our professional installation ensures your egress window is fully code-compliant, properly sealed, and integrated seamlessly into your foundation. We handle the excavation, cutting, installation, and finishing."
+      ],
+      "points": [
+        "Ensures code-compliance for basement bedrooms and living areas.",
+        "Dramatically increases natural light, making the space feel larger.",
+        "Provides a vital, safe exit route in case of fire.",
+        "Includes a durable window well and cover for protection."
+      ]
+    },
+    "waterproofing": {
+      "title": "Advanced Basement Waterproofing",
+      "image": "/src/assets/images/services/basement/waterproofing.jpg",
+      "description": [
+        "A dry basement is the foundation of a healthy home. Our comprehensive waterproofing solutions are designed to protect your basement from water intrusion, dampness, and mold growth, safeguarding your property and your family's health.",
+        "We offer a range of interior and exterior methods to address the specific water issues your home faces, from foundation cracks to hydrostatic pressure."
+      ],
+      "points": [
+        "Protects your foundation and investment from costly water damage.",
+        "Prevents mold and mildew growth for better indoor air quality.",
+        "Solutions include interior drainage systems, sump pumps, and exterior membranes.",
+        "Permanent foundation crack repair using high-pressure injection."
+      ]
+    }
+  },
+  "bathroom": {
+    "full-remodel": {
+      "title": "Luxury Full Bathroom Remodel",
+      "image": "/src/assets/images/services/bathroom/full-remodel.jpg",
+      "description": [
+        "Reimagine your bathroom as a personal sanctuary. Our full remodel service is a complete overhaul of your existing space, designed to create a spa-like retreat that combines luxury, functionality, and timeless style.",
+        "We manage the entire process, from designing a new, efficient layout to handling all plumbing, electrical, and finishing work. Your new bathroom will be a masterpiece of comfort and design."
+      ],
+      "points": [
+        "Complete gut and renovation for a total transformation.",
+        "Intelligent layout design to maximize space and flow.",
+        "Installation of high-end fixtures, custom vanities, and premium materials.",
+        "Focus on superior waterproofing and ventilation."
+      ]
+    },
+    "shower-tub": {
+      "title": "Shower and Tub Systems",
+      "image": "/src/assets/images/services/bathroom/shower-tub.jpg",
+      "description": [
+        "The shower and tub are the centerpiece of any bathroom. We specialize in installing a wide range of systems to suit your lifestyle, from practical tub-to-shower conversions to luxurious, custom-tiled walk-in showers and deep soaking tubs.",
+        "We ensure every installation is perfectly waterproofed and beautifully finished."
+      ],
+      "points": [
+        "Tub-to-shower conversions for accessibility and modern style.",
+        "Installation of freestanding soaking tubs and jetted whirlpools.",
+        "Custom walk-in showers with frameless glass doors.",
+        "Durable, easy-to-clean surrounds in tile, acrylic, or solid surface."
+      ]
+    },
+    "tilework": {
+      "title": "Exquisite Custom Tilework",
+      "image": "/src/assets/images/services/bathroom/tilework.jpg",
+      "description": [
+        "Elevate your bathroom with the artistry of custom tilework. Our skilled craftsmen are experts in installing a variety of materials, including ceramic, porcelain, glass, and natural stone.",
+        "From intricate mosaic backsplashes to large-format tile floors, we create stunning, durable surfaces that define your space. We can also install in-floor heating systems for an added touch of luxury."
+      ],
+      "points": [
+        "Expert installation of ceramic, porcelain, and natural stone tiles.",
+        "Custom patterns and designs for floors, walls, and shower surrounds.",
+        "Professional grouting and sealing for longevity and easy maintenance.",
+        "Optional heated flooring systems for ultimate comfort."
+      ]
+    },
+    "vanity-fixtures": {
+      "title": "Vanities, Fixtures, and Lighting",
+      "image": "/src/assets/images/services/bathroom/vanity-fixtures.jpg",
+      "description": [
+        "The right vanity and fixtures are the finishing touches that complete your bathroom's design. We offer installation of a wide selection of products to match your style and budget.",
+        "From floating vanities and vessel sinks to water-saving toilets and elegant faucets, we'll help you select and install the perfect components. We also specialize in layered lighting schemes and high-performance ventilation."
+      ],
+      "points": [
+        "Installation of new vanities, countertops, sinks, and faucets.",
+        "Upgraded, multi-layered lighting for function and ambiance.",
+        "High-efficiency toilets and fixtures to conserve water.",
+        "Powerful, quiet ventilation fans to control moisture."
+      ]
+    }
+  },
+  "concrete": {
+    "driveways": {
+      "title": "Durable Concrete Driveways & Walkways",
+      "image": "/src/assets/images/services/concrete/driveways.jpg",
+      "description": [
+        "A professionally installed concrete driveway is a long-term investment in your home's curb appeal and functionality. We specialize in pouring high-strength, durable concrete driveways, walkways, and aprons that are built to withstand the elements and heavy use.",
+        "Our process includes proper site preparation, reinforcement with steel rebar, and precise finishing to ensure a surface that is both beautiful and incredibly resilient."
+      ],
+      "points": [
+        "High-strength concrete mix for maximum durability and longevity.",
+        "Expert repair of cracks, spalling, and uneven surfaces.",
+        "Properly placed control joints to prevent random cracking.",
+        "Custom-designed walkways to enhance your landscape and curb appeal."
+      ]
+    },
+    "patios": {
+      "title": "Custom Concrete Patios",
+      "image": "/src/assets/images/services/concrete/patios.jpg",
+      "description": [
+        "Create the ultimate outdoor living space with a custom-designed concrete patio. Concrete offers unmatched design versatility, allowing for any shape, size, or finish you can imagine.",
+        "Whether you prefer a classic broom finish, a modern smooth surface, or a decorative stamped pattern, we can create a patio that serves as the perfect foundation for entertaining, grilling, and relaxing."
+      ],
+      "points": [
+        "Custom shapes and sizes to perfectly fit your backyard.",
+        "Multiple finish options including broom, trowel, stamped, or colored.",
+        "An affordable and durable alternative to pavers or wood decks.",
+        "Built to last with proper reinforcement and drainage."
+      ]
+    },
+    "foundations": {
+      "title": "Solid Poured Foundations",
+      "image": "/src/assets/images/services/concrete/foundations.jpg",
+      "description": [
+        "The foundation is the most critical component of any structure. We provide expert foundation services for new homes, additions, and garages, ensuring a stable and secure base that will last a lifetime.",
+        "Our team adheres strictly to engineering specifications and local building codes, using high-quality materials and proven techniques to deliver a foundation you can build on with confidence."
+      ],
+      "points": [
+        "Poured concrete foundations and footings for new construction.",
+        "Strict adherence to all building codes and structural standards.",
+        "Integrated waterproofing and drainage solutions.",
+        "Foundation walls that are strong, straight, and plumb."
+      ]
+    },
+    "stamped": {
+      "title": "Decorative Stamped Concrete",
+      "image": "/src/assets/images/services/concrete/stamped.jpg",
+      "description": [
+        "Achieve the luxurious look of natural stone, brick, or slate without the high cost. Stamped concrete is a decorative technique that uses specialized molds and coloring agents to imprint patterns and textures onto freshly poured concrete.",
+        "It's an ideal choice for patios, walkways, and pool decks, offering a high-end aesthetic with the durability and low maintenance of concrete."
+      ],
+      "points": [
+        "Mimics the appearance of expensive materials like stone, brick, or wood.",
+        "A cost-effective way to achieve a sophisticated, custom look.",
+        "Available in a vast array of patterns, textures, and colors.",
+        "Sealed for protection against weather and stains."
+      ]
+    }
+  },
+  "decks": {
+    "composite": {
+      "title": "Low-Maintenance Composite Decks",
+      "image": "/src/assets/images/services/decks/composite.jpg",
+      "description": [
+        "Enjoy the beauty of a deck without the constant upkeep. Composite decking is an innovative material made from a blend of wood fibers and recycled plastic, engineered to resist the elements.",
+        "It won't rot, warp, or splinter, and it never needs staining or sealing. With a wide range of colors and grain patterns, you can get the look of exotic hardwood with none of the hassle."
+      ],
+      "points": [
+        "Extremely low-maintenance; resists fading, staining, and mold.",
+        "Incredibly durable and backed by long-term warranties.",
+        "Available in a wide range of rich colors and realistic wood finishes.",
+        "A sustainable choice, often made from recycled materials."
+      ]
+    },
+    "wood": {
+      "title": "Classic Wood Decks",
+      "image": "/src/assets/images/services/decks/wood.jpg",
+      "description": [
+        "There's nothing quite like the timeless, natural beauty of a real wood deck. We build stunning, sturdy decks using high-quality lumber, from affordable and durable pressure-treated pine to the rich tones of cedar and exotic hardwoods.",
+        "A wood deck is a classic addition that adds warmth and value to any home, creating a natural extension of your living space."
+      ],
+      "points": [
+        "The authentic, classic beauty of real wood.",
+        "Options include pressure-treated pine, cedar, and premium hardwoods.",
+        "Custom designs to complement your home's architecture.",
+        "Can be stained or painted to match your desired color scheme."
+      ]
+    },
+    "repair": {
+      "title": "Deck Repair & Restoration",
+      "image": "/src/assets/images/services/decks/repair.jpg",
+      "description": [
+        "Is your existing deck showing its age? We can bring it back to life. Our repair and restoration services address common issues like rotten boards, loose railings, and unstable stairs.",
+        "We can replace damaged components, reinforce the structure, and perform a full refinishing to make your deck safe, beautiful, and ready for years of enjoyment."
+      ],
+      "points": [
+        "Replacement of rotten deck boards and wobbly railings.",
+        "Structural repairs to footings and joists to ensure safety.",
+        "Complete power washing, sanding, and refinishing services.",
+        "Extend the life of your existing deck at a fraction of the cost of replacement."
+      ]
+    },
+    "features": {
+      "title": "Custom Deck Features & Add-ons",
+      "image": "/src/assets/images/services/decks/features.jpg",
+      "description": [
+        "Elevate your deck from a simple platform to a fully functional outdoor room with our custom features. We can design and build a variety of enhancements to maximize your comfort, privacy, and enjoyment.",
+        "From integrated seating and lighting to overhead structures, we can tailor your deck to be the ultimate outdoor oasis."
+      ],
+      "points": [
+        "Built-in benches, planters, and creative storage solutions.",
+        "Integrated low-voltage lighting for ambiance and safety.",
+        "Custom pergolas and privacy screens for shade and seclusion.",
+        "Multi-level designs and outdoor kitchen integration."
+      ]
+    }
+  },
+  "gutters": {
+    "seamless": {
+      "title": "Seamless Aluminum & Copper Gutters",
+      "image": "/src/assets/images/services/gutters/seamless.jpg",
+      "description": [
+        "Protect your home's foundation with a high-performance seamless gutter system. Unlike traditional sectional gutters, our seamless gutters are custom-formed on-site to the exact dimensions of your home, creating a single, continuous trough.",
+        "This design eliminates the leaks and weak points that are common in sectional systems, ensuring water is channeled away from your home effectively."
+      ],
+      "points": [
+        "Custom-fabricated on-site for a perfect, leak-proof fit.",
+        "Eliminates unsightly seams and weak points.",
+        "Available in durable, rust-proof aluminum in dozens of colors.",
+        "Premium copper options for a timeless, elegant look."
+      ]
+    },
+    "guards": {
+      "title": "Advanced Gutter Guard Systems",
+      "image": "/src/assets/images/services/gutters/guards.jpg",
+      "description": [
+        "Tired of climbing ladders to clean clogged gutters? A gutter guard system is the solution. We install professional-grade gutter protection that prevents leaves, twigs, pine needles, and other debris from entering your gutters while allowing water to flow freely.",
+        "This system protects your home from water damage and saves you from the dangerous task of frequent gutter cleaning."
+      ],
+      "points": [
+        "Permanently prevents leaves and debris from clogging your gutters.",
+        "Eliminates the need for risky and frequent gutter cleaning.",
+        "Protects against water overflow, which can damage your foundation and fascia.",
+        "Various styles available, including screens and surface-tension hoods."
+      ]
+    },
+    "cleaning": {
+      "title": "Professional Gutter Cleaning",
+      "image": "/src/assets/images/services/gutters/cleaning.jpg",
+      "description": [
+        "Clogged gutters can lead to serious and expensive problems, including foundation damage, roof leaks, and pest infestations. Our professional cleaning service ensures your gutter system is functioning at its best.",
+        "We safely and thoroughly remove all debris from your gutters and downspouts, inspect the system for any issues, and ensure proper water flow."
+      ],
+      "points": [
+        "Safe and complete removal of all leaves, sticks, and blockages.",
+        "Flushing of downspouts to ensure they are clear and functional.",
+        "Prevents water damage to your roof, siding, and foundation.",
+        "Recommended twice a year, in the spring and fall."
+      ]
+    },
+    "repair": {
+      "title": "Gutter & Downspout Repair",
+      "image": "/src/assets/images/services/gutters/repair.jpg",
+      "description": [
+        "Damaged gutters can't protect your home effectively. We offer comprehensive repair services to address any issues with your current system. Whether you have leaks, sagging sections, or disconnected downspouts, our team can restore your gutters to proper working order.",
+        "Prompt repairs are essential to prevent minor issues from turning into major water damage."
+      ],
+      "points": [
+        "Fixing leaks at seams and end caps.",
+        "Re-securing sagging gutters and loose hangers.",
+        "Replacing damaged or crushed sections of gutters and downspouts.",
+        "Re-grading gutters to ensure proper slope and water flow."
+      ]
+    }
+  },
+  "kitchen": {
+    "full-remodel": {
+      "title": "Transformative Full Kitchen Remodel",
+      "image": "/src/assets/images/services/kitchen/full-remodel.jpg",
+      "description": [
+        "The kitchen is the heart of the home, and our full remodel service is designed to make it a space that is both beautiful and highly functional. We work with you to create a new kitchen from the ground up, tailored to your cooking style, family needs, and aesthetic preferences.",
+        "From reconfiguring the layout for better workflow to installing custom cabinets, premium countertops, and professional-grade appliances, we manage every detail."
+      ],
+      "points": [
+        "Complete redesign and renovation of your entire kitchen.",
+        "Focus on creating an ergonomic and efficient layout (the 'work triangle').",
+        "Includes custom cabinetry, countertops, flooring, lighting, and appliances.",
+        "Adds significant enjoyment and financial value to your home."
+      ]
+    },
+    "cabinets": {
+      "title": "Custom & Semi-Custom Cabinets",
+      "image": "/src/assets/images/services/kitchen/cabinets.jpg",
+      "description": [
+        "Kitchen cabinets define the style and provide the essential storage for your space. We offer a wide range of cabinet solutions, from high-quality semi-custom lines to fully custom, handcrafted cabinetry.",
+        "For a budget-friendly update, we also offer cabinet refacing, which replaces the doors and drawer fronts while keeping the existing cabinet boxes. We'll help you choose the perfect style, finish, and hardware."
+      ],
+      "points": [
+        "Professional installation of custom and semi-custom cabinets.",
+        "Cabinet refacing for a cost-effective kitchen update.",
+        "Installation of modern hardware and innovative storage solutions.",
+        "Soft-close hinges and full-extension drawers come standard."
+      ]
+    },
+    "countertops": {
+      "title": "Premium Countertop Installation",
+      "image": "/src/assets/images/services/kitchen/countertops.jpg",
+      "description": [
+        "New countertops can instantly elevate the look of your kitchen. We provide professional templating, fabrication, and installation of a wide variety of premium surfaces.",
+        "Whether you desire the timeless elegance of natural granite, the durability and consistency of quartz, or the warm look of butcher block, we ensure a perfect fit and flawless finish. Our service includes the careful removal and responsible disposal of your old countertops."
+      ],
+      "points": [
+        "Expert installation of granite, quartz, marble, and butcher block.",
+        "Precise digital templating for a seamless, perfect fit.",
+        "Wide selection of colors, patterns, and edge profiles.",
+        "Includes disconnection and reconnection of plumbing fixtures."
+      ]
+    },
+    "backsplash": {
+      "title": "Stylish Backsplash & Tiling",
+      "image": "/src/assets/images/services/kitchen/backsplash.jpg",
+      "description": [
+        "A backsplash is a perfect opportunity to add a splash of personality to your kitchen. It not only protects your walls from splatters but also serves as a key design element that ties the room together.",
+        "Our expert tile setters can create a stunning backsplash using a variety of materials, from classic subway tile to intricate glass mosaics and natural stone."
+      ],
+      "points": [
+        "Adds a functional and stylish focal point to your kitchen.",
+        "Expert installation of subway tile, mosaic, glass, and natural stone.",
+        "Custom designs to complement your cabinets and countertops.",
+        "We also offer durable and beautiful tile flooring installation."
+      ]
+    }
+  },
+  "roofing": {
+    "asphalt": {
+      "title": "Architectural Asphalt Shingle Roofing",
+      "image": "/src/assets/images/services/roofing/asphalt.jpg",
+      "description": [
+        "Modern asphalt shingles offer a fantastic combination of durability, affordability, and style. We specialize in installing architectural (or dimensional) shingles, which provide a rich, textured appearance that enhances your home's curb appeal.",
+        "Our complete roofing system includes a high-quality underlayment, ice and water shield in vulnerable areas, and proper ventilation to ensure your roof lasts for decades."
+      ],
+      "points": [
+        "The most popular and cost-effective roofing choice.",
+        "Architectural shingles provide a high-definition, dimensional look.",
+        "Available in a vast array of colors to match any home style.",
+        "Installed as a complete system for maximum protection and longevity."
+      ]
+    },
+    "metal": {
+      "title": "Durable Metal Roofing Systems",
+      "image": "/src/assets/images/services/roofing/metal.jpg",
+      "description": [
+        "For the ultimate in longevity and durability, consider a metal roof. Metal roofing systems can last 50 years or more with minimal maintenance. They are exceptionally resistant to high winds, fire, and impact.",
+        "Furthermore, metal roofs are highly energy-efficient, reflecting solar heat to significantly reduce your summer cooling costs. We offer standing seam and screw-down panel systems in a variety of colors and finishes."
+      ],
+      "points": [
+        "Extremely durable with a lifespan of 50+ years.",
+        "Highly energy-efficient, helping to lower utility bills.",
+        "Superior resistance to fire, wind, and insect damage.",
+        "A sustainable choice, often made with recycled content and is 100% recyclable."
+      ]
+    },
+    "repair": {
+      "title": "Expert Roof Leak Repair",
+      "image": "/src/assets/images/services/roofing/repair.jpg",
+      "description": [
+        "A small leak can quickly lead to major interior water damage and mold growth. Our experienced technicians are experts at tracking down the source of roof leaks and performing lasting repairs.",
+        "We address all common issues, including missing shingles, damaged flashing, and failing pipe boots, to restore the integrity of your roof and protect your home."
+      ],
+      "points": [
+        "Fast and reliable leak detection and repair.",
+        "Replacement of missing, cracked, or storm-damaged shingles.",
+        "Repair and sealing of flashing around chimneys, vents, and skylights.",
+        "Preventative maintenance to identify potential issues early."
+      ]
+    },
+    "commercial": {
+      "title": "Commercial & Flat Roofing",
+      "image": "/src/assets/images/services/roofing/commercial.jpg",
+      "description": [
+        "We provide comprehensive roofing services for commercial buildings, which often feature flat or low-slope roof designs. We are certified installers of modern, single-ply membrane systems like TPO and EPDM.",
+        "These materials provide a durable, waterproof, and energy-efficient surface that is ideal for commercial applications. We also offer regular maintenance plans to protect your investment and extend the life of your commercial roof."
+      ],
+      "points": [
+        "Installation and repair of flat and low-slope roofing systems.",
+        "Specializing in TPO, EPDM, and PVC roofing membranes.",
+        "Energy-efficient 'cool roof' coatings to reduce cooling costs.",
+        "Proactive maintenance plans to prevent leaks and extend roof life."
+      ]
+    }
+  },
+  "siding": {
+    "vinyl": {
+      "title": "Versatile Vinyl Siding",
+      "image": "/src/assets/images/services/siding/vinyl.jpg",
+      "description": [
+        "Give your home an instant facelift with new vinyl siding. This popular choice offers an unbeatable combination of durability, low maintenance, and affordability. Modern vinyl siding is engineered to withstand harsh weather without cracking or fading, and it never needs to be painted.",
+        "With a huge variety of colors, textures, and profiles available, you can achieve almost any look, from traditional clapboard to rustic board and batten."
+      ],
+      "points": [
+        "A durable, affordable, and very low-maintenance siding option.",
+        "Resists fading, cracking, and denting.",
+        "Available in a wide array of colors and profiles, including insulated options.",
+        "Never needs painting, saving you time and money."
+      ]
+    },
+    "fiber-cement": {
+      "title": "Premium Fiber Cement Siding",
+      "image": "/src/assets/images/services/siding/fiber-cement.jpg",
+      "description": [
+        "Fiber cement siding is a top-tier product for homeowners who demand the best in performance and aesthetics. Composed of cement, sand, and cellulose fibers, it is incredibly durable and resistant to virtually everything – fire, rot, insects, and extreme weather.",
+        "It can be manufactured to convincingly mimic the look of natural wood, stucco, or stone, offering premium beauty with minimal upkeep."
+      ],
+      "points": [
+        "Extremely durable; resists fire, rot, pests, and impact.",
+        "Can authentically replicate the look of wood, stucco, or stone.",
+        "Holds paint exceptionally well for long-lasting color.",
+        "A high-return investment that boosts your home's value."
+      ]
+    },
+    "wood": {
+      "title": "Natural Wood Siding",
+      "image": "/src/assets/images/services/siding/wood.jpg",
+      "description": [
+        "For a timeless, authentic, and organic look, nothing compares to real wood siding. It offers a rich, warm aesthetic that can complement any architectural style, from rustic to modern.",
+        "We install a variety of wood species, including cedar and pine, in several profiles like clapboard and shiplap. While it requires more maintenance than other options, its natural beauty is unmatched."
+      ],
+      "points": [
+        "Provides a classic, warm, and natural look for your home.",
+        "Available in various species like cedar, pine, and redwood.",
+        "Can be painted or stained to achieve your desired finish.",
+        "A traditional material that adds character and charm."
+      ]
+    },
+    "repair": {
+      "title": "Siding, Soffit & Fascia Repair",
+      "image": "/src/assets/images/services/siding/repair.jpg",
+      "description": [
+        "Damaged siding not only looks bad but can also leave your home vulnerable to moisture and pests. We provide expert repair services for all types of siding, replacing cracked, warped, or missing panels.",
+        "We also specialize in repairing or replacing the soffit and fascia – the critical components that protect your roofline and attic from weather and pests."
+      ],
+      "points": [
+        "Replacement of cracked, warped, or storm-damaged siding panels.",
+        "Careful color and texture matching to blend with your existing siding.",
+        "Soffit and fascia repair to protect your roof structure.",
+        "Prevents water intrusion and pest infestations."
+      ]
+    }
+  },
+  "windows": {
+    "replacement": {
+      "title": "Energy-Efficient Window Replacement",
+      "image": "/src/assets/images/services/windows/replacement.jpg",
+      "description": [
+        "Upgrading your home's windows is one of the smartest investments you can make. New, energy-efficient windows can dramatically reduce your heating and cooling bills, improve indoor comfort by eliminating drafts, and reduce outside noise.",
+        "We offer a wide selection of high-performance replacement windows in vinyl, wood, and fiberglass frames, all featuring advanced technologies like Low-E glass and argon gas fill."
+      ],
+      "points": [
+        "Upgrade old, inefficient windows to new, energy-efficient models.",
+        "Choose from durable vinyl, classic wood, or strong fiberglass frames.",
+        "Improve home comfort, reduce outside noise, and lower your energy bills.",
+        "Double-pane and triple-pane options with Low-E coatings."
+      ]
+    },
+    "new-construction": {
+      "title": "New Construction Windows",
+      "image": "/src/assets/images/services/windows/new-construction.jpg",
+      "description": [
+        "For new homes and additions, proper window installation is critical to ensure a weathertight building envelope. New construction windows are designed with a nailing fin that allows them to be integrated directly into the home's structure.",
+        "Our team ensures every window is perfectly plumb, level, and square, and uses advanced flashing and sealing techniques to guarantee a lifetime of leak-free performance."
+      ],
+      "points": [
+        "Professional installation of windows in new homes and additions.",
+        "Proper flashing and sealing techniques to prevent air and water leaks.",
+        "A wide variety of styles to match your home's architecture.",
+        "Ensures a weathertight seal for maximum energy efficiency."
+      ]
+    },
+    "doors": {
+      "title": "Entry & Patio Door Installation",
+      "image": "/src/assets/images/services/windows/doors.jpg",
+      "description": [
+        "Your front door is the first impression your home makes. We install beautiful, secure, and energy-efficient entry doors in fiberglass and steel. We also specialize in installing smooth-gliding patio doors that connect your indoor and outdoor living spaces.",
+        "A new door can significantly enhance your home's security, curb appeal, and energy efficiency."
+      ],
+      "points": [
+        "Installation of entry doors, patio doors, and storm doors.",
+        "Enhance your home's security with modern locking systems.",
+        "Improve curb appeal with a wide range of styles and finishes.",
+        "Energy-efficient models with tight seals to prevent drafts."
+      ]
+    },
+    "skylights": {
+      "title": "Skylight & Sun Tunnel Installation",
+      "image": "/src/assets/images/services/windows/skylights.jpg",
+      "description": [
+        "Flood your home with natural light with the addition of skylights or sun tunnels. Skylights are an excellent way to bring light and a sense of openness to rooms like kitchens and bathrooms. For hallways or smaller spaces, a sun tunnel can capture sunlight from the roof and channel it down into the room.",
+        "Our professional, leak-proof installation ensures you can enjoy the benefits of natural light for years to come."
+      ],
+      "points": [
+        "Bring bright, natural light into dark rooms and hallways.",
+        "Fixed and venting skylight options available.",
+        "Sun tunnels are a cost-effective solution for smaller spaces.",
+        "Professional, 'no-leak' installation guaranteed."
+      ]
+    }
+  }
+}

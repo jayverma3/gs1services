@@ -1,0 +1,104 @@
+.cc-section {
+  padding: 4rem 2rem;
+}
+
+.cc-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #2a2825, #1c1a17);
+  padding: 3rem 4rem;
+  border-radius: 20px;
+  border: 1px solid #444;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.cc-text-content {
+  flex: 2 1 400px;
+  color: #f0f0f0;
+}
+
+.cc-title {
+  font-family: "fraunces", serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #f3ca20;
+  margin: 0 0 1rem 0;
+  line-height: 1.2;
+}
+
+.cc-description {
+  font-family: "Merriweather Sans", sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin: 0 0 2rem 0;
+  max-width: 500px;
+}
+
+.cc-contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cc-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: #e0e0e0;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.cc-contact-item:hover {
+  color: #f3ca20;
+}
+
+.cc-action-area {
+  flex: 1 1 200px;
+  text-align: center;
+}
+
+.cc-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: #f3ca20;
+  color: #1c1a17;
+  font-family: "fraunces", serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cc-cta-button:hover {
+  background-color: #ffde59;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(243, 202, 32, 0.15);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .cc-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 3rem 2rem;
+  }
+
+  .cc-contact-info {
+    align-items: center;
+  }
+
+  .cc-action-area {
+    margin-top: 1rem;
+  }
+}

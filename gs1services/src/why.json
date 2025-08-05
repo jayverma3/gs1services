@@ -1,0 +1,42 @@
+{
+  "basement": {
+    "title": "Why Remodel Your Basement?",
+    "description": "A finished basement adds valuable living space to your home, increasing its value and providing a dedicated area for entertainment, a home office, or a guest suite. It's a cost-effective way to expand your home's square footage without the expense of a full addition."
+  },
+  "bathroom": {
+    "title": "Why Remodel Your Bathroom?",
+    "description": "A bathroom remodel can improve the functionality and aesthetics of one of the most used rooms in your home. It can also increase your home's resale value and improve energy efficiency with modern fixtures."
+  },
+  "concrete": {
+    "title": "Why Choose Concrete?",
+    "description": "Concrete is a durable, long-lasting, and low-maintenance material for driveways, patios, and walkways. It can be customized with stamps and colors to create a unique look for your home."
+  },
+  "decks": {
+    "title": "Why Add a Deck?",
+    "description": "A deck extends your living space to the outdoors, providing a perfect spot for relaxing, entertaining, and enjoying nature. It enhances your home's appeal and can significantly increase its value."
+  },
+  "gutters": {
+    "title": "Why Maintain Your Gutters?",
+    "description": "Properly functioning gutters are essential for protecting your home from water damage. They direct rainwater away from your foundation, siding, and landscaping, preventing costly repairs and preserving your home's structural integrity."
+  },
+  "kitchen": {
+    "title": "Why Remodel Your Kitchen?",
+    "description": "The kitchen is the heart of the home, and a remodel can create a more functional, inviting, and modern space for cooking and gathering. It's also one of the best investments for increasing your home's value."
+  },
+  "roofing": {
+    "title": "Why Replace Your Roof?",
+    "description": "A new roof is a critical investment in your home's safety and protection. It prevents leaks, improves energy efficiency, and enhances curb appeal. A well-maintained roof can last for decades, providing peace of mind and saving you money on future repairs."
+  },
+  "siding": {
+    "title": "Why Install New Siding?",
+    "description": "New siding can dramatically improve your home's appearance, boosting its curb appeal and value. It also provides an opportunity to improve your home's insulation and energy efficiency, leading to lower utility bills."
+  },
+  "windows": {
+    "title": "Why Replace Your Windows?",
+    "description": "New windows can significantly improve your home's energy efficiency, reducing heating and cooling costs. They also enhance your home's appearance, increase its value, and can reduce outside noise."
+  },
+  "insulation": {
+    "title": "Why Insulate Your Home?",
+    "description": "Proper insulation is key to a comfortable and energy-efficient home. It helps maintain a consistent temperature year-round, reduces your energy bills, and can even help with noise reduction."
+  }
+}

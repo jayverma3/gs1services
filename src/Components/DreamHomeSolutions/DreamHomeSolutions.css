@@ -1,0 +1,80 @@
+.dream-home-container {
+  background-color: #1c1a17;
+  color: #f5f1d0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: "fraunces", serif;
+  gap: 30px;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 10; /* Ensure it is above the header */
+}
+
+.logore {
+  width: 300px;
+  max-width: 90vw;
+  height: auto;
+  object-fit: contain;
+}
+
+.dream-home-title {
+  line-height: 1.2;
+  font-size: 6rem;
+  margin: 0;
+  font-weight: 300;
+  font-family: "fraunces", serif;
+  font-style: normal;
+  font-stretch: normal;
+  font-variant: normal;
+}
+
+.dream-home-subtitle {
+  line-height: 1.2;
+  font-size: 2rem;
+  margin: 0;
+  font-weight: 300;
+  font-family: "fraunces", serif;
+  font-style: normal;
+  font-stretch: normal;
+  font-variant: normal;
+  margin: 10px 0 20px 0;
+}
+
+.dream-home-button {
+  background-color: #f5f1d0;
+  color: rgb(10, 31, 12);
+  border: none;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  font-weight: 1000;
+  font-family: "fraunces";
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dream-home-button:hover {
+  background-color: rgb(255, 225, 0);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .dream-home-title {
+    font-size: 3rem;
+  }
+  .dream-home-subtitle {
+    font-size: 1.2rem;
+  }
+  .logore {
+    width: 200px;
+  }
+  /*.dream-home-container {
+    position: relative;
+    z-index: 10000;  Increase z-index on small screens to stay above header 
+  }*/
+}
